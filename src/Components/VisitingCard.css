@@ -1,181 +1,920 @@
-/* Общие стили */
-.container {
-    font-family: Manrope, sans-serif;
-    margin: 0;
-    background-color: #1f3c42;
+element-styles {
+   display: inline-block;
+   width: 1920px;
+}
 
-  }
+
+.personal-info-card {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: space-between;
+   /* padding-top: 24px; */
+   background: white;
+}
+
+.flex-box-container {
+   width: auto;       /* ширина всей видимой области */
+   height: auto;      /* высота всей видимой области */
+   box-sizing: border-box;
+   display: flex;
+   /* flex-direction: row; */
+   /* align-items: center; */
+   justify-content: space-between;
+   margin-top: 20px;
+   overflow: none;
+   background: white;
+}
+
+
+.vertical-button-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   width: 50%;
+   /* height: 79px; */
+   overflow: hidden;
+   background: #58f3a8;
+   margin-left: 20px;
+   margin-right: 10px;
+}
+
+.center-aligned-column-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: row;
+   align-items: stretch;
+   justify-content: center;
+   width: 238px;
+}
+
+.purple-box {
+   box-sizing: border-box;
+   /* flex: 0 0 auto; */
+   width: 50%;
+   height: 79px;
+   overflow: hidden;
+   background: #321d6f;
+   margin-left: 10px;
+   margin-right: 20px;
+}
+
+
+.Image {
+   box-sizing: border-box;
+   /* flex: 0 0 auto; */
+   max-width: auto;
+   max-width: auto;
+   overflow: hidden;
+   margin-left: 10px;
+   margin-right: 20px;
+   margin-bottom: 20px;
+   display: flex;
+  justify-content: center; /* горизонтальное центрирование */
+  align-items: center;     /* вертикальное центрирование, если нужно */
+}
+
+.card-layout {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   /* align-items: stretch; */
+   justify-content: space-between;
+   /* padding: 24px 40px; */
+}
+
+.profile-card1 {
+   
+   
+
+
+     width: auto;       /* ширина всей видимой области */
+   height: auto;      /* высота всей видимой области */
+   box-sizing: border-box;
+   display: flex;
+   /* flex-direction: row; */
+   /* align-items: center; */
+   justify-content: space-between;
+margin-top: 20px;
+   overflow: none;
+   background: white;
+}
+
+.intro-text-container {
+ 
+   background: #321d6f;
   
-  /* Верхняя часть с фоном, заголовками */
-  .header-section {
+
+
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: center;
+   justify-content: flex-start;
+   width: 50%;
+   /* height: 79px; */
+   overflow: hidden;
+   margin-left: 20px;
+   margin-right: 10px;
+
+   
+}
+
+.royal-purple-box {
+   box-sizing: border-box;
+   width: 70%;
+   max-width: auto;
+   /* padding: 52px 30px 223px; */
+   background: #321d6f;
+}
+
+.majestic-heading {
+   
+  
+   font: 600 40px/47px Manrope, sans-serif;
+   color: white;
+   text-align: start;
+   /* letter-spacing: -1.6px; */
+   /* white-space: pre-wrap; */
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100vh;
-    background-color: #1f3c42;
-    background-image: url('../assets/image\ 11.png');
-    background-size: cover;
-    background-position: center;
-    color: white;
-    padding: 10px;
-  }
-  
-  /* Верхняя строка с проектами */
-  .header-top,
-  .header-bottom {
-    display: flex;
-    justify-content: space-between;
-    padding: 10px 20px;
-  }
-  
-  .header-top h5,
-  .header-bottom h5 {
-    margin: 0;
-  }
-  
-  /* Заголовок */
-  .main-title {
-    font-size: 35px;
-    padding: 20px;
-    text-align: left;
-  }
-  
-  .highlight {
-    color: #1DD692;
-  }
-  
-  /* Основной блок контента */
-  .content-section {
-    padding: 20px;
-    background-color: #1f3c42;
-    color: white;
-  }
-  
-  /* Проекты */
-  .projects {
-     display: flex;
-        justify-content: space-between;
-        width: auto;
-        padding: 20px;
-  }
-  
-  .project-box {
-    background-color: #274C53;
-        border: 10px solid #1f3c42;
-        color: white;
-        border-radius: 35px;
-        padding: 10px;
-        width: 100%;
-  }
-  
-  .project-box img {
-  top: 0; /* Прижимаем к верхнему краю */
-  left: 0; /* Прижимаем к левому краю */
-  max-width: 100%; /* Ограничение по ширине */
-  max-height: 200px; /* Ограничение по высоте */
-  }
-  
-  .project-box p {
-    margin-top: 10px;
-    font-size: 14px;
-    line-height: 1.4;
-    text-align: center;
-  }
-  
-  /* Контактные данные */
-  .contacts {
-    /* margin-top: 40px; */
+   justify-content: space-between;
+   
+   
+   align-items: center;
+   /* padding: 10px;
+   z-index: 3; */
+   font-size: 2vw;
 
 
-display: flex;
-        background-color: #1f3c42;
+   
+}
 
-        /* color: #ffffff; */
-        width: auto;
-        justify-content: space-between;
-        align-items: flex-end;
-        /* height: 100vh; */
+.profile {
+   box-sizing: border-box;
+   display: block;
+   width: 929px;
+   max-width: initial;
+   height: 630px;
+   margin-left: 20px;
+   border: none;
+   object-fit: cover;
+}
 
-  }
-  
-  h1 {
-    font-size: 24px;
-    margin-bottom: 20px;
-  }
-  
-  h1 .highlight {
-    color: #1DD692;
-  }
-  
-  /* Контактная информация */
-  .contact-info {
-    /* display: flex;
-    flex-direction: column;
-    gap: 10px; */
+.personal-card {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   gap: 18.5px;
+   align-items: stretch;
+   justify-content: flex-start;
+   background: #321d6f;
+   margin-left: 20px;
+   margin-right: 20px;
+}
 
+.standout-heading2 {
+   flex: 0 0 auto;
+   padding: 0;
+   margin-left: 20p;
+   font: 600 64px/47px Manrope, sans-serif;
+   color: white;
+   letter-spacing: -2.56px;
+   white-space: pre-wrap;
+}
 
- display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-between;
-margin-left: 10px;
-margin-top: 10px;
-margin-bottom: 10px;
+.profile-image-container {
+   display: flex;
+   flex: 0 0 auto;
+   max-width: none;
+   height: auto;
+}
+
+.hero-text {
+   flex: 0 0 auto;
+   align-self: flex-end;
+   padding: 0;
+   padding-right: 14px;
+   padding-left: 14px;
+   margin: 0;
+   margin-top: 1.25px;
+   font: 600 64px/47px Manrope, sans-serif;
+   color: white;
+   letter-spacing: -2.56px;
+   white-space: pre-wrap;
+}
+
+.profile-card {
+ box-sizing: border-box;
+   display: flex;
+   /* flex: 0 0 auto; */
+   flex-direction: column;
+   align-items: center;
+   justify-content: space-between;
+width: 70%;
+   height: 79px;
+   /* overflow: hidden; */
 margin-right: 10px;
-        background-color: #1f3c42;
+   background: #321d6f;
+}
+
+.profile-section {
+   box-sizing: border-box;
+   display: flex;
+   /* flex: 0 0 auto; */
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   width: 34.5%;
+   height: 79px;
+   overflow: hidden;
+   background: #58f3a8;
+   margin-left: 10px;
+}
+
+.self-intro-button-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 113px;
+}
+
+.engineering-journey-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   gap: 24px;
+   align-items: stretch;
+   justify-content: flex-start;
+   padding: 24px 34px 20px 40px;
+
+}
+
+.content-wrapper {
+   flex: 0 0 auto;
+   margin-top: 20px;
+   margin-left: 20px;
+   margin-right: 20px;
+}
+
+.central-content-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: space-between;
+   width: 100%;
+   padding: 241px 19px 193px;
+   background: #321d6f;
+}
+
+.content-wrapper1 {
+   flex: 0 0 auto;
+      justify-content: space-between;
+      overflow: none;
+         background: #321d6f;
+         margin-left: 20px;
+         margin-right: 20px;
+         margin-top: 20px;
+
+}
+
+.content-wrapper10 {
+   flex: 0 0 auto;
+      justify-content: space-between;
+      overflow: hidden;
+         background: #321d6f;
+         margin-left: 20px;
+         margin-right: 20px;
+         
+
+}
+
+.hero-text-block {
+   box-sizing: border-box;
+   max-width: Auto  ;
+   padding: 0;
+   margin-left: 20px;
+
+   /* font: 600 24px/28px Raleway, sans-serif; */
+   color: white;
+   text-align: left;
+   white-space: pre-wrap;
+   
+}
 
 
-  }
-  
-  .contact-item {
-    /* display: flex;
-    align-items: center;
-    gap: 10px; */
-display: flex;
-        justify-content: flex-start;
-        background-color: #1f3c42;
-        color: white;
-        width: 100%;
-        text-align: left;
-        align-items: center;
-        /* margin-left: 70px; */
-        margin-top: 10px;
+.hero-text-block10 {
+   box-sizing: border-box;
+   max-width: Auto  ;
+   padding: 0;
+   margin-left: 20px;
+   /* font: 600 24px/28px Raleway, sans-serif; */
+   color: rgb(255, 255, 255);
+   text-align: left;
+   background-color: #321d6f;
+
+   white-space: pre-wrap;
+}
+
+.enterprise-journey-section {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: row;
+   margin-left: 20px;
+   gap: 5%;
+   /* align-items: flex-start; */
+   justify-content: space-between;
+   width: 16%;
+   /* margin-top: 19.5px; */
+}
+.cards-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+}
+
+.left-align {
+  justify-content: flex-start;
+}
+
+.right-align {
+  justify-content: flex-end;
+}
+
+.green-box-card-content {
+  box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 344px;
+   height: 120px;
+   padding-right: 15px;
+   padding-left: 15px;
+   overflow: hidden;
+   background: #58f3a8;
+}
+
+.left-text p {
+  text-align: left;
+}
+
+.right-text p {
+  text-align: right;
+}
+
+.enterprise-journey-section10 {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: row;
+      margin-left: 20px;
+
+   gap: 5%;
+   /* align-items: flex-end; */
+   justify-content: space-between;
+   width: 16%;
+   /* margin-top: 19.5px; */
+}
+
+
+.green-box-card-content {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 344px;
+   height: 120px;
+   padding-right: 15px;
+   padding-left: 15px;
+   overflow: hidden;
+   background: #58f3a8;
+}
+
+/* .majestic-text-block1 {
+ 
+   font: 600 22px/28px Raleway, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+} */
+
+.project-summary-card {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 344px;
+   height: 120px;
+   padding-right: 11px;
+   padding-left: 11px;
+   overflow: hidden;
+   background: #58f3a8;
+}
+
+.project-card {
+   box-sizing: border-box;
+   display: flex;
+   /* flex: 0 0 auto; */
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   /* width: 344px;
+   height: 120px;
+   padding-right: 18px;
+   padding-left: 18px; */
+   overflow: none;
+   background: #58f3a8;
+}
+
+/* .content-section {
+   flex: 0 0 auto;
+   padding-left: 728px;
+   margin-top: 138px; */
+   /* justify-content: flex-end; */
+/* } */
 
 
 
 
-  }
+
+.standout-heading {
+   padding: 0;
+   margin: 0;
+   font: 600 24px/28px Raleway, sans-serif;
+   color: white;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+.content-group {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: row;
+   gap: 20px;
+   align-items: center;
+   justify-content: flex-start;
+   margin-top: 21.5px;
+}
+
+.predstavlenie {
+   display: flex;
+   justify-content: space-between;
+   font: 600 30px/0px Manrope, sans-serif;
+   color: #000000;
+   align-items: center;
+   /* padding: 10px;
+   z-index: 3; */
+   font-size: 2vw;
+ 
+}
+
+
+
+.OSEBE {
+   
+ display: flex;
+   justify-content: space-between;
+   font: 600 30px/30px Manrope, sans-serif;
+   flex-direction: row;
+   color: #000000;
+   align-items: center;
+   /* padding: 10px;
+   z-index: 3; */
+
+
+}
+
+.PROJECTS {
+   display: flex;
+   justify-content: space-between;
+   font: 600 30px/0px Manrope, sans-serif;
+   color: #000000;
+   align-items: center;
+   padding: 10px;
+   z-index: 3;
+ 
+}
+
+.CONTACTS {
+   display: flex;
+   justify-content: center; /* Центрировать по горизонтали */
+   font: 600 30px/0px Manrope, sans-serif;
+   color: #000000;
+   align-items: center; /* Центрировать по вертикали */
+   padding: 10px;
+   z-index: 3;
+}
+
+
+.majestic-text-block {
+   flex: 0 0 auto;
+   padding: 0;
+   margin: 0;
+   font: 600 22px/30px Raleway, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+.content-panel {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 344px;
+   height: 120px;
+   padding-right: 21px;
+   padding-left: 21px;
+   overflow: hidden;
+   background: #58f3a8;
+}
+
+.standout-heading1 {
+   padding: 0;
+   margin: 0;
+   margin-top: 20px;
+   font: 600 24px/28px Raleway, sans-serif;
+   color: white;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+.project-button-container {
+      width: auto;       /* ширина всей видимой области */
+   height: auto;      /* высота всей видимой области */
+   box-sizing: border-box;
+   display: flex;
+   /* flex-direction: row; */
+   /* align-items: center; */
+   justify-content: space-between;
+   /* padding-right: 40px;
+   padding-left: 40px; */
+   overflow: auto;
+   margin-top: 20px;
+   margin-left: 20px;
+   margin-right: 20px;
+
+
+}
+
+.Fotos-realisovanyh-projectov { 
+   box-sizing: border-box; 
+   display: flex; 
+   flex: 0 0 auto; 
+   flex-direction: column; 
+   align-items: center; 
+   justify-content: flex-start; 
+   width: 891px; height: 79px; 
+   overflow: hidden; 
+   background: #58f3a8; }
+
+
+ 
+
+.project-gallery-button-container1 {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: center;
+   justify-content: space-between;
+   width: 32.6%;
+   height: 79px;
+   background: #58f3a8;
+   margin-right: 10px;
+
+
+
+
+
+}
+
+.project-gallery-button-container {
   
-  .contact-item img {
-    width: 22px;
-    height: 22px;
-  }
+   background: #321d6f;
+
+
+
+
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: flex-start;
+   width: 70%;
+   height: 79px;
+   margin-left: 10px;
+
+
+
+
+}
+
+.vertical-centered-column-container {
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: space-between;
+   margin-top: 20px;
+   margin-left: 20px;
+margin-right: 20px;
+}
+
+.dashboard-layout-container {
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: row;
+   gap: 20px;
+   align-items: flex-start;
+   justify-content: space-between;
+}
+
+.hierarchical-text-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 1 1 0;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: space-between;
+   background: #b0b0b0;
+}
+
+
+.dispatcher-shield-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: flex-end;
+   max-width: initial;
+   height: 557px;
+   padding-top: 502px;
+   background-image: url('../Assets/dispatcher-shield-container.png');
+   border: none;
+}
+
+.dispatcher-panel-style {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: center;
+   justify-content: flex-start;
+   padding-right: 2.5px;
+   background: #58f3a8;
+}
+
+.dispatcher-info-heading {
+   flex: 0 0 auto;
+   padding: 0;
+   margin: 0;
+   font: 600 24px/60px Manrope, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+
+.dispatcher-shield-container1 {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: flex-end;
+   max-width: initial;
+   height: 557px;
+   padding-top: 502px;
+   background-image: url('../Assets/poisk_company_175 1.png');
+   background-size: cover;
+   border: none;
+}
+
+.telemechanics-stand {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: flex-end;
+   max-width: initial;
+   height: 557px;
+   padding-top: 502px;
+   background-image: url('../Assets/IMG_20200327_084952.png');
+   background-size: cover;
+   border: none;
+}
+
+.control-panel-section-styles {
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: row;
+   gap: 20px;
+   align-items: flex-start;
+   justify-content: flex-start;
+   margin-top: 20px;
+}
+
+.control-panel-section {
+   box-sizing: border-box;
+   flex: 0 0 600px;
+   background: #b0b0b0;
+}
+
+.control-panel-container1 {
+   box-sizing: border-box;
+   width: 100%;
+   padding-top: 502px;
+   background-image: url('../Assets/IMG_20190919_121103.png');
+   background-size: cover;
+   border: none;
+}
+
+.control-panel-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+   justify-content: flex-start;
+   width: 100%;
+   padding-right: 44px;
+   padding-left: 44px;
+   background: #58f3a8;
+}
+
+.purple-heading-text-style {
+   flex: 0 0 auto;
+   padding: 0;
+   margin: 0;
+   font: 600 24px/60px Manrope, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+.control-cabin-styles {
+   box-sizing: border-box;
+   flex: 0 0 auto;
+   background: #b0b0b0;
+}
+
+.crane-control-cabin-st-petersburg {
+   box-sizing: border-box;
+   max-width: initial;
+   height: 557px;
+   padding-top: 502px;
+   background-image: url('../Assets/Кабина 1.png');
+   background-size: cover;
+   border: none;
+}
+
+.crane-control-panel-text-style {
+   box-sizing: border-box;
+   padding: 0;
+   padding-right: 29px;
+   padding-left: 29px;
+   margin: 0;
+   font: 600 24px/60px Manrope, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+   background: #58f3a8;
+}
+
+.data-tracking-system-style {
+   box-sizing: border-box;
+   width: 100%;
+   padding-top: 502px;
+   background-image: url('../Assets/195662 1.png');
+   background-size: cover;
+   border: none;
+}
+
+.data-tracking-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: flex-start;
+   width: 100%;
+   padding-right: 10.5px;
+   background: #58f3a8;
+}
+
+.data-record-title {
+   padding: 0;
+   margin: 0;
+   font: 600 24px/60px Manrope, sans-serif;
+   color: #321d6f;
+   text-align: left;
+   letter-spacing: -0.96px;
+   white-space: pre-wrap;
+}
+
+.contact-info-button-container {
+   box-sizing: border-box;
+   display: flex;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: center;
+   width: 295px;
+}
+
+.flex-column-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: flex-start;
+   margin-top: 20px;
+   margin-left: 20px;
+   margin-right: 20px;
+
+}
+
+.purple-box-container {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: column;
+   align-items: stretch;
+   justify-content: flex-start;
+   padding-right: 16px;
+   padding-left: 16px;
+   background: #321d6f;
+   background-color: #321d6f;
+  background-image: url('../Assets/Logo.png');
+  background-size: contain;
+  background-repeat: no-repeat;
   
-  .year {
-    margin-top: 10px;
-    background-color: #1f3c42;
-    padding: 10px 20px;
-    border-radius: 10px;
-    font-size: 24px;
-    font-weight: bold;
-    display: inline-block;
-  }
+  /* смешивание цветов и изображений */
   
-  /* Соцсети */
-  .social-icons {
-    display: flex;
-    gap: 20px;
-    margin-top: 20px;
-  }
-  
-  .social-item {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 14px;
-  }
-  
-  .social-item img {
-    width: 20px;
-    height: 20px;
-  }
+
+}
+
+.flex-container-with-images {
+   box-sizing: border-box;
+   display: flex;
+   flex: 0 0 auto;
+   flex-direction: row;
+   align-items: flex-start;
+   justify-content: flex-end;
+   max-width: initial;
+   height: 1095px;
+   padding: 44px 3px 719px;
+   background: url("https://s3-alpha-sig.figma.com/img/c322/a52b/40e5d7816041868448fff5d07634fb84?Expires=1746403200&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=DejqePZO6uRqezQ6VQjHFxjxkkRrTDK6P8yWiVmkmwu0f2xLI0jClR7giCCqWQIaKeViAGQob1xBotnAJeo9byuq7hQ3dm4iMH4OEhOUP~9oMLccy19~8tnIGNY4Hajp5KZ~tDQESfcvqSgkjrNXCCpBGys7lR9OAdudY94njfGmmUaDMD80rqPhqy961Vy7q6UnLj-X2ZyGHk2zL7KW7MkjlCKCdrOemY9bGmRel6dU6EHPdUKhfh8TjeIAynfv93VrcwcYeGsYAR0JCiqIfm3bgSK~os~Yaq6lCEs8OhrWSaGiEJnUmYXBwJJgUB-1gzbm9xd4ugw305SXfjMBEQ__")
+   50% / cover no-repeat;
+   border: none;
+}
+
+.image-container-with-border-radius1 {
+   box-sizing: border-box;
+   display: block;
+   width: 262px;
+   max-width: initial;
+   height: 332px;
+   margin-right: 34px;
+   border: none;
+   border-radius: 20px;
+   mix-blend-mode: color-dodge;
+   object-fit: cover;
+}
+
+.image-container-with-border-radius {
+   box-sizing: border-box;
+   display: block;
+   width: 262px;
+   max-width: initial;
+   height: 332px;
+   border: none;
+   border-radius: 20px;
+   mix-blend-mode: color-dodge;
+   object-fit: cover;
+}
+

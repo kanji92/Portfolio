@@ -10,7 +10,7 @@ function App() {
       <Posts/> 
       <PostForm />
       <VisitingCard />
-      <Contakts/>
+      {/* <Contakts/> */}
     </>
   );
 }
